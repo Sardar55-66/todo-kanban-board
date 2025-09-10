@@ -1,0 +1,6 @@
+@use './components/styles/_Board.scss';
+@use './components/styles/_Column.scss';
+@use './components/styles/_TaskCard.scss';
+@use './components/styles/_NewTaskForm.scss';
+
+html,body,#root{height:100%}

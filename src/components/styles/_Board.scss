@@ -1,0 +1,40 @@
+.board-root {
+  padding: 24px;
+  background: #f9fafb;
+  min-height: 100vh;
+}
+
+.board-columns {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .board-columns {
+    gap: 12px;
+  }
+  .column {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .board-root {
+    padding: 8px;
+  }
+  .board-columns {
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 0;
+  }
+  .column {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 10px;
+  }
+}

@@ -1,0 +1,60 @@
+.newtask-form {
+  padding: 16px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.newtask-input, .newtask-textarea, .newtask-select {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.newtask-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.newtask-btn {
+  margin-left: auto;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.newtask-btn-todo {
+  background: #f59e42;
+}
+.newtask-btn-todo:hover {
+  background: #d97706;
+}
+.newtask-btn-inprogress {
+  background: #2563eb;
+}
+.newtask-btn-inprogress:hover {
+  background: #1d4ed8;
+}
+.newtask-btn-done {
+  background: #22c55e;
+}
+.newtask-btn-done:hover {
+  background: #15803d;
+}
+@media (max-width: 600px) {
+  .newtask-form {
+    padding: 8px;
+  }
+  .newtask-btn {
+    font-size: 0.95rem;
+    padding: 7px 12px;
+  }
+}

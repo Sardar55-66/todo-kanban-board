@@ -1,0 +1,116 @@
+.task-card {
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  border: 1px solid #f3f4f6;
+  background: #fff;
+  transition: box-shadow 0.2s, border 0.2s;
+  word-break: break-word;
+}
+.task-card-todo {
+  background: #fefce8;
+  border-color: #fde68a;
+}
+.task-card-inprogress {
+  background: #dbeafe;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+}
+.task-card-done {
+  background: #bbf7d0;
+  border-color: #4ade80;
+  color: #15803d;
+}
+.task-card-dragging {
+  box-shadow: 0 4px 16px rgba(59,130,246,0.15);
+  border-color: #60a5fa;
+}
+.task-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.task-card-title {
+  font-weight: 500;
+  font-size: 1rem;
+  flex: 1 1 auto;
+  word-break: break-word;
+}
+.task-card-edit-btn {
+  background: none;
+  border: none;
+  padding: 2px;
+  cursor: pointer;
+  margin-left: 8px;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+.task-card-edit-btn:hover {
+  opacity: 1;
+}
+.task-card-edit-title {
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 500;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  padding: 4px 8px;
+  margin-bottom: 4px;
+}
+.task-card-edit-desc {
+  width: 100%;
+  font-size: 0.95rem;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  padding: 4px 8px;
+  margin-top: 4px;
+  margin-bottom: 4px;
+  resize: vertical;
+}
+.task-card-edit-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+.task-card-save-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 4px 14px;
+  font-size: 0.97rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.task-card-save-btn:hover {
+  background: #1d4ed8;
+}
+.task-card-cancel-btn {
+  background: #e5e7eb;
+  color: #374151;
+  border: none;
+  border-radius: 5px;
+  padding: 4px 14px;
+  font-size: 0.97rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.task-card-cancel-btn:hover {
+  background: #d1d5db;
+}
+.task-card-desc {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 4px;
+}
+@media (max-width: 600px) {
+  .task-card {
+    padding: 8px;
+    font-size: 0.95rem;
+  }
+  .task-card-title {
+    font-size: 0.98rem;
+  }
+}
